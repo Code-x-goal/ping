@@ -1,0 +1,191 @@
+
+@font-face {
+    font-family: lib;
+    src: url(LibreFranklin-Italic-VariableFont_wght.ttf);
+    font-weight: 100 900;
+}
+body{
+  height:100%;
+    width:45vw;
+/* it defines the shape of the project*/
+  margin: 0px auto;
+    text-align: center;
+    /* used to centre the whole body */
+    font-family: lib;
+}
+
+.body{
+   width: inherit; 
+   height: 350px;
+   color:  hsl(0, 0%, 59%);
+   /* shape of the image */
+}
+
+.header{
+    font-size: 2.5rem;
+    font-weight: 200;
+    margin: 0px;
+}
+
+.head{
+padding: 50px 0px;
+}
+
+.heap{
+    /* for the paragraph at the top */
+    font-size: 1.1rem;
+    padding-top: 0px 0px 10px;
+}
+.input{
+    /* used to create space between the input button */
+    display: flex;
+   justify-content:space-between;
+    width:45vw;
+}
+
+input{
+    width: 300px;
+    height: 40px;
+    border:1px solid black;
+    border-radius: 20px;
+    padding-left: 25px;
+    padding-top: 10px 0px 10px;
+}
+
+.hide{
+    display: none;
+    color: red;
+    font-size: x-small;
+    margin: 0px;
+    text-align: left;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+button{
+    width: 35%;
+    height: 40px;
+    padding: 5px 0px;
+    background-color: blue;
+    color: white;
+    border: 1px solid hsla(223, 100%, 88%, 0.5);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 3px 3px 5px  hsl(223, 100%, 88%);
+
+}
+
+button:hover{
+   background-color: hsl(223, 100%, 88%);
+}
+
+body img{
+    padding-top: 50px;
+}
+
+
+.footer{
+   
+    /* places the images side by side */
+    margin:0px auto;
+    width: 120px;
+}
+
+
+.footer img{
+    height: 25px;
+    margin-left: 10px;
+   
+}
+
+
+@media screen and (max-width:1000px) {
+    body{
+          width:90vw;
+      }
+      
+      .input{
+        /* used to create space between the input button */
+        flex-direction: column;
+        width:90vw;
+        height: 100px;
+    }
+    .body{
+        height: 200px;
+    }
+    button{
+        width: unset;
+        padding: unset;
+    }
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* # Front-end Style Guide
+
+## Layout
+
+The designs were created to the following widths:
+
+- Mobile: 375px
+- Desktop: 1440px
+
+> 💡 These are just the design sizes. Ensure content is responsive and meets WCAG requirements by testing the full range of screen sizes from 320px to large screens.
+
+## Colors
+
+### Primary
+
+- Blue: hsl(223, 87%, 63%)
+
+### Secondary
+
+- Pale Blue: hsl(223, 100%, 88%)
+- Light Red: hsl(354, 100%, 66%)
+
+### Neutral
+
+- Gray: hsl(0, 0%, 59%)
+- Very Dark Blue: hsl(209, 33%, 12%)
+
+## Typography
+
+### Body Copy
+
+- Font size: 20px
+
+### Fonts
+
+- Family: [Libre Franklin](https://fonts.google.com/specimen/Libre+Franklin)
+- Weights: 300, 600, 700
+
+## Icons
+
+For the social icons, you can use a font icon library. Some suggestions can be found below:
+
+- [Font Awesome](https://fontawesome.com)
+- [IcoMoon](https://icomoon.io)
+- [Ionicons](https://ionicons.com)
+
+> 💎 [Upgrade to Pro](https://www.frontendmentor.io/pro?ref=style-guide) for design file access to see all design details and get hands-on experience using a professional workflow with tools like Figma.
+ */
